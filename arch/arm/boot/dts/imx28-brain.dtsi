@@ -360,7 +360,7 @@
 			pinctrl-names = "default";
 			pinctrl-0 = <&usb0_id_pins_a>;
 			vbus-supply = <&reg_usb0_vbus>;
-			dr_mode = "host";
+			dr_mode = "peripheral";
 			status = "okay";
 		};
 	};
